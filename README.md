@@ -1,5 +1,9 @@
 # TRUSTVISION 3D — Simulateur interactif Zero Trust
 
+> **Created by Sabir MGALLES**
+
+**Windows:** extract the ZIP, then double click `LANCER.bat` (Python is installed via winget if missing; first launch needs internet).
+
 Plateforme pédagogique : un **jumeau numérique 3D** d'une entreprise fictive (*Northwind Dynamics*), des scores de confiance simulés, une analyse comportementale par machine learning local et six scénarios animés.
 
 > **Tout est fictif.** Les données sont synthétiques, les prédictions sont étiquetées « simulées », et l'application ne se connecte à aucun réseau, compte ou système de sécurité réel (le backend écoute uniquement sur `127.0.0.1`).
@@ -9,7 +13,7 @@ Plateforme pédagogique : un **jumeau numérique 3D** d'une entreprise fictive (
 Prérequis : **Python 3.10+**. Node.js 18+ n'est nécessaire que pour reconstruire l'interface (le dossier `frontend/dist` est déjà fourni).
 
 ```bash
-./start.sh            # Linux / macOS   (Windows : start.bat)
+./start.sh            # Linux / macOS   (Windows : LANCER.bat)
 ```
 
 ou manuellement :
